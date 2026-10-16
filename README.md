@@ -125,3 +125,9 @@ This project serves as an excellent foundation for building robust email spam cl
 Contributions and feedback are always welcome. Let’s make the digital communication space safer and more efficient together!
 
 ---
+
+---
+
+## 👤 Author
+
+**Sparsh Agarwal** — [GitHub](https://github.com/sparsh0106) · [LinkedIn](https://www.linkedin.com/in/sparsh-agarwal-4b443b304/)
